@@ -15,6 +15,7 @@ Well right this way!
 * **Left Click** - Shoot
 * **Right Click** - Fire Missile
 * **Middle Mouse Click** - Lock On Target
+* **=** - Open/Close Enemy Spawner
 
 ## Ship Setup
 
